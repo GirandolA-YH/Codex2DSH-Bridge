@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "description": "DSH 右侧栏的「作业监控」只读面板：复用 dsh-monitor 采样核心，经宿主同源路由读取桥状态，不新增监听端口",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",

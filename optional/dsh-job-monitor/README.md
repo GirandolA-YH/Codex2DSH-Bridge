@@ -100,4 +100,4 @@ npm run test:without-config # 无本地配置时，29 项执行、5 项明确标
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。本组件随 [Codex2DSH-Bridge](https://github.com/GirandolA-YH/Codex2DSH-Bridge) 发布。
+MITNC-1.0，见 [LICENSE](LICENSE)。本组件随 [Codex2DSH-Bridge](https://github.com/GirandolA-YH/Codex2DSH-Bridge) 发布。

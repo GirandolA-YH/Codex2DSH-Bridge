@@ -292,4 +292,4 @@ reports/        IMPLEMENTATION-REPORT.md、test-results.json、source-manifest.j
 
 生产示例中的 `YOUR_USER` 和 `C:\Projects\Codex2DSH-Bridge` 都是占位值，须按本机目录填写。不要直接运行生产模板。自动孤儿清理保持关闭，DSH模型与凭据沿用DSH自身配置。先用离线自测确认安装，再在Codex中确认五个工具可见并调用 `dsh_health`。真实作业需要单独明确任务范围、预算及验收标准，失败不会自动付费重试。
 
-本项目采用 [MIT License](LICENSE) 开源。使用、修改和分发时，请保留许可证中的版权及许可声明。第三方依赖仍遵循各自的许可证。
+本项目采用 [MITNC-1.0](LICENSE) 授权发布。使用、修改和分发时，请保留许可证中的版权及许可声明。第三方依赖仍遵循各自的许可证。
